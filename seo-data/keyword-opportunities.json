@@ -1,6 +1,6 @@
 {
   "site": "https://biomassaflorestal.com.br",
-  "updatedAt": "2026-12-05T12:28:58.826Z",
+  "updatedAt": "2026-12-05T20:49:55.331Z",
   "keywords": [
     {
       "keyword": "abastecimento de biomassa para industria",
@@ -69,8 +69,8 @@
     {
       "keyword": "cavaco de madeira para caldeira",
       "firstSeenAt": "2026-10-28T12:36:58.754Z",
-      "lastSeenAt": "2026-11-24T20:46:28.299Z",
-      "occurrences": 13,
+      "lastSeenAt": "2026-12-05T20:49:55.331Z",
+      "occurrences": 15,
       "source": "initial-seed",
       "topic": "cavaco de madeira para caldeira"
     },
@@ -85,8 +85,8 @@
     {
       "keyword": "cavaco de madeira para caldeira preço",
       "firstSeenAt": "2026-10-29T02:17:57.104Z",
-      "lastSeenAt": "2026-11-24T20:46:28.299Z",
-      "occurrences": 6,
+      "lastSeenAt": "2026-12-05T20:49:55.331Z",
+      "occurrences": 7,
       "source": "google-autocomplete",
       "topic": "cavaco de madeira para caldeira"
     },
