@@ -1,11 +1,11 @@
 {
-  "seedIndex": 2,
-  "totalRuns": 151,
-  "lastRunAt": "2026-12-17T20:22:43.488Z",
+  "seedIndex": 3,
+  "totalRuns": 152,
+  "lastRunAt": "2026-12-17T23:46:44.862Z",
   "lastError": null,
-  "lastSeed": "fornecedor de biomassa florestal",
+  "lastSeed": "cavaco de madeira para caldeira",
   "keywordCount": 28,
   "newKeywordsThisRun": 0,
-  "suggestionCount": 0,
+  "suggestionCount": 2,
   "sitemapUrlCount": 15
 }
