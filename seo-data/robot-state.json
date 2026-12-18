@@ -1,11 +1,11 @@
 {
-  "seedIndex": 4,
-  "totalRuns": 153,
-  "lastRunAt": "2026-12-18T04:28:43.315Z",
+  "seedIndex": 5,
+  "totalRuns": 154,
+  "lastRunAt": "2026-12-18T10:45:10.809Z",
   "lastError": null,
-  "lastSeed": "consumo de lenha em caldeira industrial",
+  "lastSeed": "poder calorifico da lenha de eucalipto",
   "keywordCount": 28,
   "newKeywordsThisRun": 0,
-  "suggestionCount": 0,
+  "suggestionCount": 1,
   "sitemapUrlCount": 15
 }
